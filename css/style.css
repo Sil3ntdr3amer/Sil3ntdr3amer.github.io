@@ -1,12 +1,12 @@
 :root {
-    --background: #111018;
-    --surface: #1a1824;
-    --surface-light: #242131;
-    --text: #f5f3fa;
-    --muted: #c5bfd0;
-    --accent: #b896ff;
-    --accent-dark: #8a5de8;
-    --border: #3a3449;
+    --background: #0a0f0d;
+    --surface: #111816;
+    --surface-light: #1a221e;
+    --text: #f0fdf4;
+    --muted: #86a89a;
+    --accent: #34d399;
+    --accent-dark: #10b981;
+    --border: #24302b;
     --max-width: 1100px;
 }
 
@@ -48,7 +48,7 @@ a {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(17, 16, 24, 0.96);
+    background: rgba(10, 15, 13, 0.96);
     border-bottom: 1px solid var(--border);
 }
 
@@ -86,7 +86,7 @@ a {
 
 .hero {
     padding: 7rem 0 6rem;
-    background: linear-gradient(135deg, #111018 0%, #211b31 100%);
+    background: linear-gradient(135deg, #0a0f0d 0%, #14201a 100%);
 }
 
 .hero-content {
@@ -166,12 +166,12 @@ h4 {
 
 .button.primary {
     background: var(--accent);
-    color: #15121d;
+    color: #052e1f;
 }
 
 .button.primary:hover,
 .button.primary:focus {
-    background: #cfb8ff;
+    background: #6ee7b7;
 }
 
 .button.secondary:hover,
@@ -232,7 +232,7 @@ h4 {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
-    background: #0c0b10;
+    background: #0a0f0d;
 }
 
 .project-content {
